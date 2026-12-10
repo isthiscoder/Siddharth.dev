@@ -73,6 +73,7 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .label + .section-note { margin-top: -6px; }
 .lede { margin: 0; }
 .lede + .lede { margin-top: 1em; }
+.about-note { margin: 1em 0 0; padding-left: 1.2em; }
 .section-note { margin: 0 0 18px; }
 
 /* Projects */
