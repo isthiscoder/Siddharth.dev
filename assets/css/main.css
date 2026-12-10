@@ -66,6 +66,7 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .work { padding: 96px 0 0; min-width: 0; }
 .block { scroll-margin-top: 48px; }
 .block + .block { margin-top: 96px; }
+#about + .block { margin-top: 56px; }
 .label {
   margin: 0 0 18px; font-family: var(--serif); font-weight: 700; color: var(--ink);
   font-size: 34px; line-height: 1.1; letter-spacing: -.005em;
@@ -169,6 +170,7 @@ a.u-head:hover { text-decoration: underline; text-decoration-thickness: 1px; tex
   .social { margin-top: 24px; }
   .work { padding-top: 56px; }
   .block + .block { margin-top: 72px; }
+  #about + .block { margin-top: 44px; }
   .p-title { font-size: 27px; }
   .label { font-size: 30px; }
   .w-title { font-size: 21px; }
