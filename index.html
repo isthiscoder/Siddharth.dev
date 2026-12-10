@@ -31,6 +31,12 @@ layout: default
     {%- for para in p.about %}
     <p class="lede">{{ para }}</p>
     {%- endfor %}
+    {%- if p.about_note and p.about_note != "" %}
+    {%- capture mail %}<a href="mailto:{{ p.email }}">email</a>{% endcapture %}
+    <ul class="about-note">
+      <li class="lede">{{ p.about_note | escape | replace: "[email]", mail }}</li>
+    </ul>
+    {%- endif %}
   </section>
 
   <section id="projects" class="block" aria-labelledby="h-projects">
