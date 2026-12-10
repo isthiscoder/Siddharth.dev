@@ -9,8 +9,8 @@ layout: default
     <nav class="toc" aria-label="Sections">
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
-      <a href="#playbook">Playbook</a>
       <a href="#architecture">Architecture</a>
+      <a href="#playbook">Playbook</a>
       <a href="#bitslyf">Bitslyf</a>
       <a href="#blogs">Blogs</a>
       <a href="#updates">Updates</a>
@@ -60,23 +60,6 @@ layout: default
     <a class="more" href="https://projects.isidd.dev/">All projects</a>
   </section>
 
-  <section id="playbook" class="block" aria-labelledby="h-playbook">
-    <h2 class="label" id="h-playbook">Engineering Playbook</h2>
-    <p class="section-note">End to end Technologies Explained (How it actually works).</p>
-    <ul class="writing">
-      {%- for w in site.data.playbook limit: 3 %}
-      <li>
-        <a href="{{ w.url }}">
-          <span class="w-title">{{ w.title }}</span>
-          <span class="w-note">{{ w.note }}</span>
-          <span class="w-read">{{ w.read }} min read</span>
-        </a>
-      </li>
-      {%- endfor %}
-    </ul>
-    <a class="more" href="https://playbook.isidd.dev/">Full Playbook</a>
-  </section>
-
   <section id="architecture" class="block" aria-labelledby="h-architecture">
     <h2 class="label" id="h-architecture">Projects Architecture</h2>
     <p class="section-note">End to end Architecture of Projects Explained (How i Build).</p>
@@ -92,6 +75,23 @@ layout: default
       {%- endfor %}
     </ul>
     <a class="more" href="https://architecture.isidd.dev/">Full Architecture</a>
+  </section>
+
+  <section id="playbook" class="block" aria-labelledby="h-playbook">
+    <h2 class="label" id="h-playbook">Engineering Playbook</h2>
+    <p class="section-note">End to end Technologies Explained (How it actually works).</p>
+    <ul class="writing">
+      {%- for w in site.data.playbook limit: 3 %}
+      <li>
+        <a href="{{ w.url }}">
+          <span class="w-title">{{ w.title }}</span>
+          <span class="w-note">{{ w.note }}</span>
+          <span class="w-read">{{ w.read }} min read</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+    <a class="more" href="https://playbook.isidd.dev/">Full Playbook</a>
   </section>
 
   <section id="bitslyf" class="block" aria-labelledby="h-bitslyf">
